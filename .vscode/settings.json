@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "ScriptableObjects_Javier_Benitez.slnx"
+    "dotnet.defaultSolution": "Eric_InventarioSO.slnx"
 }
